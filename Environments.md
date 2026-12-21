@@ -20,7 +20,7 @@ tools:
     jq=1.8.2-r0:                     # pin a version
 ```
 
-A section named `kali`, `debian`, `ubuntu`, `arch` or `alpine` gets its backend, image and sources from a [[module|Modules]]. Any other section names its module (`module: alpine`) or sets them itself.
+A section named `kali`, `debian`, `ubuntu`, `arch` or `alpine` gets its backend, image and sources from a [module](Modules). Any other section names its module (`module: alpine`) or sets them itself.
 
 ## Settings
 
@@ -29,7 +29,7 @@ A section named `kali`, `debian`, `ubuntu`, `arch` or `alpine` gets its backend,
 | `backend` | `apt` (default), `pacman` or `apk` |
 | `image` | Docker Hub image for generation 0, `name[:tag]`, pulled without a Docker daemon |
 | `sources` | apt source lines, pacman mirror URLs, or apk repository URLs. For pacman and apk, empty keeps the image's own |
-| `module` | a [[module|Modules]] name, or `none` |
+| `module` | a [module](Modules) name, or `none` |
 | `minimal` | Strip docs, man pages and translations. On by default |
 | `recommends` | Also install apt Recommends. Off by default |
 | `exclude` | Path globs to leave out |

@@ -34,7 +34,7 @@ Hits are grouped by name, best first: exact name, prefix, contains, then descrip
 
 GitHub itself is not searched.
 
-To search a distro you don't install from yet, add an empty section for it (see [[Modules]]) and run `grabbit env NAME bootstrap`. That pulls just the image and its package indexes.
+To search a distro you don't install from yet, add an empty section for it (see [Modules](Modules)) and run `grabbit env NAME bootstrap`. That pulls just the image and its package indexes.
 
 ## Popularity
 

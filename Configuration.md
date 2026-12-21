@@ -1,4 +1,4 @@
-`~/.config/grabbit/packages.yaml` is the whole configuration. Top-level sections say where things come from: `github`, `appimage`, `flathub`, `npm`, `pypi`, `cargo` and `feed` are sources. **Any other section is an [[environment|Environments]].**
+`~/.config/grabbit/packages.yaml` is the whole configuration. Top-level sections say where things come from: `github`, `appimage`, `flathub`, `npm`, `pypi`, `cargo` and `feed` are sources. **Any other section is an [environment](Environments).**
 
 An entry is `name: id`, `name:` alone when the id is the name, or `name: { src: id, ...options }`. Quote versions, and anything else YAML could read as a number or yes/no.
 
@@ -35,8 +35,8 @@ kali:                                 # an environment; the kali module sets ima
 | Section | id | Installs |
 |---|---|---|
 | `github` | `owner/repo` | the latest release's asset for your OS, arch and libc, unpacked |
-| `appimage` | `owner/repo` | the latest release's `.AppImage`, unpacked, with a menu entry. See [[AppImages]] |
-| `flathub` | an app id, `com.usebottles.bottles` | the app in flatpak's user installation. See [[Flatpak]] |
+| `appimage` | `owner/repo` | the latest release's `.AppImage`, unpacked, with a menu entry. See [AppImages](AppImages) |
+| `flathub` | an app id, `com.usebottles.bottles` | the app in flatpak's user installation. See [Flatpak](Flatpak) |
 | `npm` | package name | `npm install -g` into its own prefix |
 | `pypi` | package name | a venv per package; only the package's own scripts go on `PATH` |
 | `cargo` | crate name | `cargo install --locked` into its own root |
