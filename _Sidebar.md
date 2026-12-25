@@ -3,6 +3,7 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Searching and Adding](Searching-and-Adding)
+- [Toolchains](Toolchains)
 - [Environments](Environments)
 - [Modules](Modules)
 - [AppImages](AppImages)
